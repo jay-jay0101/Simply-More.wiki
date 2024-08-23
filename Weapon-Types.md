@@ -1,4 +1,4 @@
-Simply More adds an additional 10 weapon types to Simply Sword's 15 - bringing the total to 25.
+Simply More adds an additional 10 weapon types to [Simply Sword's 15](https://github.com/Sweenus/SimplySwords/wiki/Weapon-Types) - bringing the total to 25.
 
 ### Great Katana
 ![](https://i.imgur.com/jTVU2lQ.png)
