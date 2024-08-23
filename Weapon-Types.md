@@ -28,5 +28,8 @@ Simply More adds an additional 10 weapon types to [Simply Sword's 15](https://gi
 ### Quarterstaff
 ![](https://i.imgur.com/09KPnV6.png)
 
+### Great Spear
+![](https://i.imgur.com/dbX03ry.png)
+
 ### Deer Horns
 ![](https://i.imgur.com/NthTuOI.png)
