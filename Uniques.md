@@ -1,10 +1,43 @@
 Simply More adds an additional 26* Unique Weapons to [Simply Sword's 40](https://github.com/Sweenus/SimplySwords/wiki/Unique-Weapons) - bringing the total to 66.<br>
 <sub>* Including 2 craftable (joke) uniques.</sub>
 
-## Molten Flare
-![](https://imgur.com/a/oFkgN4J)
+---
 
-***
+## Molten Flare
+<table>
+  <tr>
+    <td><img src="https://i.imgur.com/1Ghi8DQ.gif" width="400px"></td>
+    <td width="400px">
+      <ul>
+        <li><b>Weapon Type:</b> Grandsword</li>
+        <li><b>Attack Damage:</b> 13</li>
+        <li><b>Attack Speed:</b> 0.6</li>
+        <br>
+        <li><u><b>Unique Effect:</b> Smoking Execution</u><br>Chance on hit to erupt damaging lava around you.<br><br><u><b>On Right Click:</b></u><br>Empower your next swing, causing it to swing twice as fast and erupt with more ferocity.</li>
+      </ul>
+    </td>
+  </tr>
+</table>
+
+## Smouldering Ruin
+<table>
+  <tr>
+    <td><img src="https://i.imgur.com/J3Ug89p.gif" width="400px"></td>
+    <td width="400px">
+      <ul>
+        <li><b>Weapon Type:</b> Backhand Blade</li>
+        <li><b>Attack Damage:</b> 7</li>
+        <li><b>Attack Speed:</b> 2.3</li>
+        <br>
+        <li><u><b>Unique Effect:</b> Doomsayer</u><br>Chance on hit to apply Wither. If the target has Withering Fate, add an additional level of it.<br><br><u><b>On Right Click:</b></u><br>Jump backwards and then turn into mist. If there is a target within 10 blocks infront of you, teleport to them, leaving a slash that inflicts Withering Fate. The target gains a higher level of Withering Fate the higher its maximum hp.</li>
+      </ul>
+    </td>
+  </tr>
+</table>
+
+
+
+---
 
 Multiple [weapon types](https://github.com/jay-jay0101/simplymore/wiki/Weapon-Types) are based on Unique Weapons from Simply Swords. Due to that, the following Unique Weapons from Simply Swords are effectively reclassified:
 
