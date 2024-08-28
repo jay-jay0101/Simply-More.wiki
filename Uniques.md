@@ -2,7 +2,7 @@ Simply More adds an additional 26* Unique Weapons to [Simply Sword's 40](https:/
 <sub>* Including 2 craftable (joke) uniques.</sub>
 
 ## Molten Flare
-![Molten Flare](https://imgur.com/a/oFkgN4J)
+![](https://imgur.com/a/oFkgN4J)
 
 ***
 
