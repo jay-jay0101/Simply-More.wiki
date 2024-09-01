@@ -19,6 +19,22 @@ Simply More adds an additional 26* Unique Weapons to [Simply Sword's 40](https:/
   </tr>
 </table>
 
+## Black Pearl
+<table>
+  <tr>
+    <td><img src="https://i.imgur.com/SUvfDXv.gif" width="400px"></td>
+    <td width="400px">
+      <ul>
+        <li><b>Weapon Type:</b> Cutlass</li>
+        <li><b>Attack Damage:</b> 9</li>
+        <li><b>Attack Speed:</b> 2</li>
+        <br>
+        <li><u><b>Unique Effect:</b> Plunder</u><br>Chance on hit to steal a positive status effect.<br><br><u><b>On Right Click:</b></u><br>Blast forward an explosive cannonball. This will hurt you if too close.</li>
+      </ul>
+    </td>
+  </tr>
+</table>
+
 ## Smouldering Ruin
 <table>
   <tr>
@@ -41,16 +57,16 @@ Simply More adds an additional 26* Unique Weapons to [Simply Sword's 40](https:/
     <td><img src="https://i.imgur.com/wasHjCn.gif" width="400px"></td>
     <td width="400px">
       <ul>
-        <li><b>Weapon Type:</b> Backhand Blade</li>
-        <li><b>Attack Damage:</b> 7</li>
-        <li><b>Attack Speed:</b> 2.3</li>
+        <li><b>Weapon Type:</b> Deer Horns</li>
+        <li><b>Attack Damage:</b> 9</li>
+        <li><b>Attack Speed:</b> 2.1</li>
         <br>
         <li><u><b>Unique Effect:</b> Drowned God's Favor</u><br>Chance on hit to cause rainfall around you which inflicts insanity. Insanity causes random head movements, weakness and slowness.<br><br><u><b>On Right Click:</b></u><br>Manifest insanity, causing the last person you hit to swap places with you, provided you hit them within the last 10 seconds and they are within 15 blocks.</li>
       </ul>
     </td>
   </tr>
 </table>
-
+https://i.imgur.com/SUvfDXv.gif
 
 ---
 Multiple [weapon types](https://github.com/jay-jay0101/simplymore/wiki/Weapon-Types) are based on Unique Weapons from Simply Swords. Due to that, the following Unique Weapons from Simply Swords are effectively reclassified:
