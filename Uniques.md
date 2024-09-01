@@ -35,10 +35,24 @@ Simply More adds an additional 26* Unique Weapons to [Simply Sword's 40](https:/
   </tr>
 </table>
 
+## Tidebreaker
+<table>
+  <tr>
+    <td><img src="https://i.imgur.com/wasHjCn.gif" width="400px"></td>
+    <td width="400px">
+      <ul>
+        <li><b>Weapon Type:</b> Backhand Blade</li>
+        <li><b>Attack Damage:</b> 7</li>
+        <li><b>Attack Speed:</b> 2.3</li>
+        <br>
+        <li><u><b>Unique Effect:</b> Drowned God's Favor</u><br>Chance on hit to cause rainfall around you which inflicts insanity. Insanity causes random head movements, weakness and slowness.<br><br><u><b>On Right Click:</b></u><br>Manifest insanity, causing the last person you hit to swap places with you, provided you hit them within the last 10 seconds and they are within 15 blocks.</li>
+      </ul>
+    </td>
+  </tr>
+</table>
 
 
 ---
-
 Multiple [weapon types](https://github.com/jay-jay0101/simplymore/wiki/Weapon-Types) are based on Unique Weapons from Simply Swords. Due to that, the following Unique Weapons from Simply Swords are effectively reclassified:
 
 **Emberlash** is now a Backhand Blade instead of a Sai/Dagger.<br>
