@@ -66,7 +66,6 @@ Simply More adds an additional 26* Unique Weapons to [Simply Sword's 40](https:/
     </td>
   </tr>
 </table>
-https://i.imgur.com/SUvfDXv.gif
 
 ---
 Multiple [weapon types](https://github.com/jay-jay0101/simplymore/wiki/Weapon-Types) are based on Unique Weapons from Simply Swords. Due to that, the following Unique Weapons from Simply Swords are effectively reclassified:
