@@ -174,17 +174,64 @@ Simply More adds an additional 26* Unique Weapons to [Simply Sword's 40](https:/
   </tr>
 </table>
 
-## Blade of the Grotesque
+## Viper's Call
 <table>
   <tr>
-    <td><img src="https://i.imgur.com/bFzCC5r.gif" width="400px"></td>
+    <td><img src="https://github.com/jay-jay0101/Simply-More/blob/main/wiki-media/vipers_call.gif?raw=true" width="400px"></td>
     <td width="400px">
       <ul>
-        <li><b>Weapon Type:</b> Claymore</li>
-        <li><b>Attack Damage:</b> 12</li>
-        <li><b>Attack Speed:</b> 1.2</li>
+        <li><b>Weapon Type:</b> Chakram</li>
+        <li><b>Attack Damage:</b> 6</li>
+        <li><b>Attack Speed:</b> 1</li>
         <br>
-        <li><u><b>Unique Effect:</b> False Appearance</u><br>While held gain slight armour and knockback resistance.<br><br><u><b>On Right Click:</b></u><br>Solidify for 2 seconds, during which you may not attack nor move, but gain extra defense. Stun anyone who hits you during this time leaving them unable to attack or move for a short duration.</li>
+        <li><u><b>Unique Effect:</b> Unending Venom</u><br>While held, status effects that run out stay active until you unequip the weapon, albeit at its weakest level.<br>This effect only occurs if held in the mainhand.<br><br><u><b>On Right Click:</b></u><br>Summon a large ring around yourself which damages and poisons enemies.</li>
+      </ul>
+    </td>
+  </tr>
+</table>
+
+## Timekeeper
+<table>
+  <tr>
+    <td><img src="https://github.com/jay-jay0101/Simply-More/blob/main/wiki-media/timekeeper.gif?raw=true" width="400px"></td>
+    <td width="250px">
+      <ul>
+        <li><b>Weapon Type:</b> Khopesh</li>
+        <li><b>Attack Damage:</b> 8</li>
+        <li><b>Attack Speed:</b> 2</li>
+      </ul>
+    </td>
+    <td width="800px">
+      <ul>
+        <li><u><b>DURING THE DAY</u></b>
+        <br>
+        <li><u><b>Unique Effect:</b> Curse of Ra</u><br>Chance on hit to lighten the area around you, making all entities glow within 30 blocks.<br><br><u><b>On Right Click:</b></u><br>Harness the sun's energy to blast a solar flare forwards which blinds, burns and blasts away foes. This effect's cooldown is lowered the closer it is midday when used.</li>
+      </ul>
+      <ul>
+        <li><u><b>DURING THE NIGHT</u></b>
+        <br>
+        <li><u><b>Unique Effect:</b> Curse of Khonsu</u><br>Chance on hit to darken the area around you, making you fast, invisible and inflicting darkness.<br><br><u><b>On Right Click:</b></u><br>Harness the moon's energy to shift the tides, blasting forwards a gravitational pull which launches foes upwards, slowing them greatly. This effect's cooldown is lowered the closer it is midnight when used.</li>
+      </ul>
+      <ul>
+        <li><u><b>WHEN INSIDE OF A DIMENSION WITHOUT A DAY/NIGHT CYCLE</u></b>
+        <br>
+        <li><u><b>Unique Effect:</b> Curse of Thoth</u><br>Chance on hit to lighten the area around you, making all entities glow within 30 blocks.<br><br>Chance on hit to darken the area around you, making you fast, invisible and inflicting darkness.</li>
+      </ul>
+    </td>
+  </tr>
+</table>
+
+## Matterbane
+<table>
+  <tr>
+    <td><img src="https://github.com/jay-jay0101/Simply-More/blob/main/wiki-media/matterbane.gif?raw=true" width="400px"></td>
+    <td width="400px">
+      <ul>
+        <li><b>Weapon Type:</b> Longsword</li>
+        <li><b>Attack Damage:</b> 9</li>
+        <li><b>Attack Speed:</b> 1.6</li>
+        <br>
+        <li><u><b>Unique Effect:</b> Negative Energy</u><br>Chance on hit to apply levitation. <br><br><u><b>On Right Click:</b></u><br>Spawn a rift which will connect to enemies within 10 blocks. These enemies glow, are slowed and are pulled back if they attempt to leave the rift's range. Rifts disappear if after 15 seconds or if you move 15 blocks away.<br><br><b>This weapon is dyable with all 16 colors of dye.</b></li>
       </ul>
     </td>
   </tr>
@@ -206,6 +253,22 @@ Simply More adds an additional 26* Unique Weapons to [Simply Sword's 40](https:/
   </tr>
 </table>
 
+## Stasis
+<table>
+  <tr>
+    <td><img src="https://github.com/jay-jay0101/Simply-More/blob/main/wiki-media/stasis.gif?raw=true" width="400px"></td>
+    <td width="400px">
+      <ul>
+        <li><b>Weapon Type:</b> Quarterstaff</li>
+        <li><b>Attack Damage:</b> 8</li>
+        <li><b>Attack Speed:</b> 2</li>
+        <br>
+        <li><u><b>Unique Effect:</b> Stagnation</u><br>Chance on hit to shock the enemy, rendering their abilities on cooldown for a few seconds.<br><br><u><b>Hold Right Click:</b></u><br>After charging, erupt lightning around you. The lightning does not hurt you.</li>
+      </ul>
+    </td>
+  </tr>
+</table>
+
 ## Tidebreaker
 <table>
   <tr>
@@ -217,6 +280,86 @@ Simply More adds an additional 26* Unique Weapons to [Simply Sword's 40](https:/
         <li><b>Attack Speed:</b> 2.1</li>
         <br>
         <li><u><b>Unique Effect:</b> Drowned God's Favor</u><br>Chance on hit to cause rainfall around you which inflicts insanity. Insanity causes random head movements, weakness and slowness.<br><br><u><b>On Right Click:</b></u><br>Manifest insanity, causing the last person you hit to swap places with you, provided you hit them within the last 10 seconds and they are within 15 blocks.</li>
+      </ul>
+    </td>
+  </tr>
+</table>
+
+## Ruyi Jingu Bang
+<table>
+  <tr>
+    <td><img src="https://github.com/jay-jay0101/Simply-More/blob/main/wiki-media/ruyi_jingu_bang.gif?raw=true" width="400px"></td>
+    <td width="400px">
+      <ul>
+        <li><b>Weapon Type:</b> Quarterstaff</li>
+        <li><b>Attack Damage:</b> 9</li>
+        <li><b>Attack Speed:</b> 2</li>
+        <br>
+        <li><u><b>Unique Effect:</b> The Monkey King</u><br><br><u><b>Hold Right Click:</b></u><br>Charge up the weapon before dealing a devastating slam. The longer it charges, the larger the weapon becomes, increasing the damage and range of the blow.</li>
+      </ul>
+    </td>
+  </tr>
+</table>
+
+## Ruptured Idol
+<table>
+  <tr>
+    <td><img src="https://github.com/jay-jay0101/Simply-More/blob/main/wiki-media/ruptured_idol.gif?raw=true" width="400px"></td>
+    <td width="400px">
+      <ul>
+        <li><b>Weapon Type:</b> Pernach</li>
+        <li><b>Attack Damage:</b> 10</li>
+        <li><b>Attack Speed:</b> 1.3</li>
+        <br>
+        <li><b>Crafts into either Holylight or Darksent</b></li>
+      </ul>
+    </td>
+  </tr>
+</table>
+
+## Holylight
+<table>
+  <tr>
+    <td><img src="https://github.com/jay-jay0101/Simply-More/blob/main/wiki-media/holylight.gif?raw=true" width="400px"></td>
+    <td width="400px">
+      <ul>
+        <li><b>Weapon Type:</b> Pernach</li>
+        <li><b>Attack Damage:</b> 10</li>
+        <li><b>Attack Speed:</b> 1.3</li>
+        <br>
+        <li><u><b>Unique Effect:</b> Blessed</u><br>Chance on hit to spread holy water, creating an aura of purity in which you gain regeneration and have negative effects cured.<br><br><u><b>On Right Click:</b></u><br>Grant you and all allies nearby a short blessing. If you take damage while it is active, nullify it and heal 2 hearts instead.</li>
+      </ul>
+    </td>
+  </tr>
+</table>
+
+## Darksent
+<table>
+  <tr>
+    <td><img src="https://github.com/jay-jay0101/Simply-More/blob/main/wiki-media/darksent.gif?raw=true" width="400px"></td>
+    <td width="400px">
+      <ul>
+        <li><b>Weapon Type:</b> Pernach</li>
+        <li><b>Attack Damage:</b> 10</li>
+        <li><b>Attack Speed:</b> 1.3</li>
+        <br>
+        <li><u><b>Unique Effect:</b> Accursed</u><br>Chance on hit to spread unholy water, creating an aura of corruption which inflicts wither and weakness to enemies within.<br><br><u><b>On Right Click:</b></u><br>Curse all enemies nearby for a short duration. Cursed enemies are blinded and slowed heavily upon taking damage. Cursed enemies also take 1.5x damage.</li>
+      </ul>
+    </td>
+  </tr>
+</table>
+
+## Boa's Fang
+<table>
+  <tr>
+    <td><img src="https://github.com/jay-jay0101/Simply-More/blob/main/wiki-media/boas_fang.gif?raw=true" width="400px"></td>
+    <td width="400px">
+      <ul>
+        <li><b>Weapon Type:</b> Backhand Blade</li>
+        <li><b>Attack Damage:</b> 7</li>
+        <li><b>Attack Speed:</b> 1.8</li>
+        <br>
+        <li><u><b>Unique Effect:</b> Deadly Embrace</u><br>Chance on hit to constrict enemies. Constricted enemies begin to suffocate and are slowed.<br><br><u><b>On Right Click:</b></u><br>Dash backwards and launch a blast of poison. Gain speed when dashing back.</li>
       </ul>
     </td>
   </tr>
