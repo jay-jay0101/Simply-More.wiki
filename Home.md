@@ -1,4 +1,4 @@
-![Logo](https://github.com/jay-jay0101/simplymore/blob/main/src/main/resources/assets/simplymore/icon.png)
+![Logo](https://github.com/jay-jay0101/Simply-More/blob/main/wiki-media/icon.gif?raw=true)
 # Welcome to the Simply More wiki!
 
 **This Mod is an addon of Simply Swords by Sweenus, see their wiki [here](https://github.com/Sweenus/SimplySwords/wiki).**
