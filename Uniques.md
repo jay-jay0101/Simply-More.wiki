@@ -391,7 +391,7 @@ Simply More adds an additional 26* Unique Weapons to [Simply Sword's 40](https:/
         <li><b>Attack Damage:</b> 9</li>
         <li><b>Attack Speed:</b> 1.4</li>
         <br>
-        <li><u><b>Unique Effect:</b> Soul Foresight</u><br>Chance on hit to steal and judge an enemy's soul. While the target is without their soul, positive effects are drained much faster. After 8 seconds, their soul is returned.<br><br><u><b>On Right Click:</b></u><b>Return a target's soul prematurely, blinding, slowing and teleporting them to you.</li>
+        <li><u><b>Unique Effect:</b> Soul Foresight</u><br>Chance on hit to steal and judge an enemy's soul. While the target is without their soul, positive effects are drained much faster. After 8 seconds, their soul is returned.<br><br><u><b>On Right Click:</b></u><br><b>Return a target's soul prematurely, blinding, slowing and teleporting them to you.</li>
       </ul>
     </td>
   </tr>
@@ -407,7 +407,7 @@ Simply More adds an additional 26* Unique Weapons to [Simply Sword's 40](https:/
         <li><b>Attack Damage:</b> 11</li>
         <li><b>Attack Speed:</b> 0.7</li>
         <br>
-        <li><u><b>Unique Effect:</b> Fatal Strike</u><br>This weapon deals 4 additional damage if the target has poison or venom.<br><br><u><b>On Right Click:</b></u><b>Summon 4 poison bolts above you which will chase down enemies. Poison bolts will wait 2 seconds before firing if an enemy is within 5 blocks of you when spawning.</li>
+        <li><u><b>Unique Effect:</b> Fatal Strike</u><br>This weapon deals 4 additional damage if the target has poison or venom.<br><br><u><b>On Right Click:</b></u><br><b>Summon 4 poison bolts above you which will chase down enemies. Poison bolts will wait 2 seconds before firing if an enemy is within 5 blocks of you when spawning.</li>
       </ul>
     </td>
   </tr>
@@ -423,7 +423,7 @@ Simply More adds an additional 26* Unique Weapons to [Simply Sword's 40](https:/
         <li><b>Attack Damage:</b> 11</li>
         <li><b>Attack Speed:</b> 1</li>
         <br>
-        <li><u><b>Unique Effect:</b> Radiant Mark</u><br>Chance on hit to apply Radiant Mark. You deal true damage equal to the level of Radiant Mark on the target on each hit. Radiant Mark is stackable, but has a lower duration the more it is applied.<br><br><u><b>Hold Right Click:</b></u><b>After a short windup, teleport to the closest foe inflicted with Radiant Mark. Cause an eruption of light that damages and pushes enemies away. You are stunned after teleporting.</li>
+        <li><u><b>Unique Effect:</b> Radiant Mark</u><br>Chance on hit to apply Radiant Mark. You deal true damage equal to the level of Radiant Mark on the target on each hit. Radiant Mark is stackable, but has a lower duration the more it is applied.<br><br><u><b>Hold Right Click:</b></u><br><b>After a short windup, teleport to the closest foe inflicted with Radiant Mark. Cause an eruption of light that damages and pushes enemies away. You are stunned after teleporting.</li>
       </ul>
     </td>
   </tr>
