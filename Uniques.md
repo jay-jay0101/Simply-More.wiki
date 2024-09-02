@@ -413,7 +413,7 @@ Simply More adds an additional 26* Unique Weapons to [Simply Sword's 40](https:/
   </tr>
 </table>
 
-## Serpentine Valour
+## Lustrous Moxie
 <table>
   <tr>
     <td><img src="https://github.com/jay-jay0101/Simply-More/blob/main/wiki-media/lustrous_moxie.gif?raw=true" width="400px"></td>
