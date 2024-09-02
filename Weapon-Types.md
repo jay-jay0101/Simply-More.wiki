@@ -20,7 +20,7 @@ Simply More adds an additional 10 weapon types to [Simply Sword's 15](https://gi
 ![](https://i.imgur.com/1DMXhV2.png)
 
 ### Dagger
-![](https://i.imgur.com/kYjFDBJ.png)
+![](https://i.imgur.com/SKa7OyX.png)
 
 ### Pernach
 ![](https://i.imgur.com/TthBvNp.png)
