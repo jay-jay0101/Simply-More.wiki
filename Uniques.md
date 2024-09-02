@@ -5,7 +5,7 @@ Simply More adds an additional 26* Unique Weapons to [Simply Sword's 40](https:/
 ## Great Slither
 <table>
   <tr>
-    <td><img src="https://i.imgur.com/kXR872I.gif" width="400px"></td>
+    <td><img src="https://github.com/jay-jay0101/Simply-More/blob/main/wiki-media/great_slither.gif?raw=true" width="400px"></td>
     <td width="400px">
       <ul>
         <li><b>Weapon Type:</b> Great Katana</li>
@@ -21,7 +21,7 @@ Simply More adds an additional 26* Unique Weapons to [Simply Sword's 40](https:/
 ## Molten Flare
 <table>
   <tr>
-    <td><img src="https://i.imgur.com/1Ghi8DQ.gif" width="400px"></td>
+    <td><img src="https://github.com/jay-jay0101/Simply-More/blob/main/wiki-media/molten_flare.gif?raw=true" width="400px"></td>
     <td width="400px">
       <ul>
         <li><b>Weapon Type:</b> Grandsword</li>
@@ -37,7 +37,7 @@ Simply More adds an additional 26* Unique Weapons to [Simply Sword's 40](https:/
 ## Grandfrost
 <table>
   <tr>
-    <td><img src="https://i.imgur.com/XQjkCrQ.gif" width="400px"></td>
+    <td><img src="https://github.com/jay-jay0101/Simply-More/blob/main/wiki-media/grandfrost.gif?raw=true" width="400px"></td>
     <td width="400px">
       <ul>
         <li><b>Weapon Type:</b> Grandsword</li>
@@ -53,7 +53,7 @@ Simply More adds an additional 26* Unique Weapons to [Simply Sword's 40](https:/
 ## Mimi-cry
 <table>
   <tr>
-    <td><img src="https://i.imgur.com/VjXXx04.gif" width="400px"></td>
+    <td><img src="https://github.com/jay-jay0101/Simply-More/blob/main/wiki-media/mimicry_purity.gif?raw=true" width="400px"></td>
     <td width="400px">
       <ul>
         <li><b>Weapon Type:</b> Katana</li>
@@ -65,7 +65,7 @@ Simply More adds an additional 26* Unique Weapons to [Simply Sword's 40](https:/
     </td>
   </tr>
   <tr>
-    <td><img src="https://i.imgur.com/vI6EJuX.gif" width="400px"></td>
+    <td><img src="https://github.com/jay-jay0101/Simply-More/blob/main/wiki-media/mimicry_twisted.gif?raw=true" width="400px"></td>
     <td width="400px">
       <ul>
         <li><b>Weapon Type:</b> Great Katana</li>
@@ -81,7 +81,7 @@ Simply More adds an additional 26* Unique Weapons to [Simply Sword's 40](https:/
 ## Glimmerstep
 <table>
   <tr>
-    <td><img src="https://i.imgur.com/dmhoi8Z.gif" width="400px"></td>
+    <td><img src="https://github.com/jay-jay0101/Simply-More/blob/main/wiki-media/glimmerstep.gif?raw=true" width="400px"></td>
     <td width="400px">
       <ul>
         <li><b>Weapon Type:</b> Lance</li>
@@ -97,7 +97,7 @@ Simply More adds an additional 26* Unique Weapons to [Simply Sword's 40](https:/
 ## The Blood Harvester
 <table>
   <tr>
-    <td><img src="https://i.imgur.com/uNsw3E3.gif" width="400px"></td>
+    <td><img src="https://github.com/jay-jay0101/Simply-More/blob/main/wiki-media/the_blood_harvester.gif?raw=true" width="400px"></td>
     <td width="400px">
       <ul>
         <li><b>Weapon Type:</b> Scythe</li>
@@ -113,7 +113,7 @@ Simply More adds an additional 26* Unique Weapons to [Simply Sword's 40](https:/
 ## Scarab Roller
 <table>
   <tr>
-    <td><img src="https://i.imgur.com/48550e7.gif" width="400px"></td>
+    <td><img src="https://github.com/jay-jay0101/Simply-More/blob/main/wiki-media/scarab_roller.gif?raw=true" width="400px"></td>
     <td width="400px">
       <ul>
         <li><b>Weapon Type:</b> Khopesh</li>
@@ -129,7 +129,7 @@ Simply More adds an additional 26* Unique Weapons to [Simply Sword's 40](https:/
 ## Black Pearl
 <table>
   <tr>
-    <td><img src="https://i.imgur.com/SUvfDXv.gif" width="400px"></td>
+    <td><img src="https://github.com/jay-jay0101/Simply-More/blob/main/wiki-media/black_pearl.gif?raw=true" width="400px"></td>
     <td width="400px">
       <ul>
         <li><b>Weapon Type:</b> Cutlass</li>
@@ -145,7 +145,7 @@ Simply More adds an additional 26* Unique Weapons to [Simply Sword's 40](https:/
 ## The Vessel Breach
 <table>
   <tr>
-    <td><img src="https://i.imgur.com/ta0WI9U.gif" width="400px"></td>
+    <td><img src="https://github.com/jay-jay0101/Simply-More/blob/main/wiki-media/the_vessel_breach.gif?raw=true" width="400px"></td>
     <td width="400px">
       <ul>
         <li><b>Weapon Type:</b> Dagger</li>
@@ -161,7 +161,7 @@ Simply More adds an additional 26* Unique Weapons to [Simply Sword's 40](https:/
 ## Blade of the Grotesque
 <table>
   <tr>
-    <td><img src="https://i.imgur.com/bFzCC5r.gif" width="400px"></td>
+    <td><img src="https://github.com/jay-jay0101/Simply-More/blob/main/wiki-media/blade_of_the_grotesque.gif?raw=true" width="400px"></td>
     <td width="400px">
       <ul>
         <li><b>Weapon Type:</b> Claymore</li>
@@ -193,7 +193,7 @@ Simply More adds an additional 26* Unique Weapons to [Simply Sword's 40](https:/
 ## Smouldering Ruin
 <table>
   <tr>
-    <td><img src="https://i.imgur.com/J3Ug89p.gif" width="400px"></td>
+    <td><img src="https://github.com/jay-jay0101/Simply-More/blob/main/wiki-media/smouldering_ruin.gif?raw=true" width="400px"></td>
     <td width="400px">
       <ul>
         <li><b>Weapon Type:</b> Backhand Blade</li>
@@ -209,7 +209,7 @@ Simply More adds an additional 26* Unique Weapons to [Simply Sword's 40](https:/
 ## Tidebreaker
 <table>
   <tr>
-    <td><img src="https://i.imgur.com/wasHjCn.gif" width="400px"></td>
+    <td><img src="https://github.com/jay-jay0101/Simply-More/blob/main/wiki-media/tidebreaker.gif?raw=true" width="400px"></td>
     <td width="400px">
       <ul>
         <li><b>Weapon Type:</b> Deer Horns</li>
