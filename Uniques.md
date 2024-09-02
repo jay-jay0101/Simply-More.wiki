@@ -97,7 +97,7 @@ Simply More adds an additional 26* Unique Weapons to [Simply Sword's 40](https:/
 ## The Blood Harvester
 <table>
   <tr>
-    <td><img src="https://i.imgur.com/kcqNQB4.gif" width="400px"></td>
+    <td><img src="https://i.imgur.com/uNsw3E3.gif" width="400px"></td>
     <td width="400px">
       <ul>
         <li><b>Weapon Type:</b> Scythe</li>
