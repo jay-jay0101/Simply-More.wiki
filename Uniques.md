@@ -365,6 +365,70 @@ Simply More adds an additional 26* Unique Weapons to [Simply Sword's 40](https:/
   </tr>
 </table>
 
+## Earthshatter
+<table>
+  <tr>
+    <td><img src="https://github.com/jay-jay0101/Simply-More/blob/main/wiki-media/earthshatter.gif?raw=true" width="400px"></td>
+    <td width="400px">
+      <ul>
+        <li><b>Weapon Type:</b> Greataxe</li>
+        <li><b>Attack Damage:</b> 12</li>
+        <li><b>Attack Speed:</b> 0.6</li>
+        <br>
+        <li><u><b>Unique Effect:</b> Shattering Edge</u><br>This weapon breaks shields. Chance on hit to inflict Armor Crunch, making an opponent's armor less effective. This effect stacks.<br><br><u><b>Hold Right Click:</b></u><br>After a short charge, slam downwards, shattering the ground around you, causing those hit to be launched, weakened, slowed and inflicted with armor crunch.</li>
+      </ul>
+    </td>
+  </tr>
+</table>
+
+## Soul Foreseer
+<table>
+  <tr>
+    <td><img src="https://github.com/jay-jay0101/Simply-More/blob/main/wiki-media/soul_foreseer.gif?raw=true" width="400px"></td>
+    <td width="400px">
+      <ul>
+        <li><b>Weapon Type:</b> Glaive</li>
+        <li><b>Attack Damage:</b> 9</li>
+        <li><b>Attack Speed:</b> 1.4</li>
+        <br>
+        <li><u><b>Unique Effect:</b> Soul Foresight</u><br>Chance on hit to steal and judge an enemy's soul. While the target is without their soul, positive effects are drained much faster. After 8 seconds, their soul is returned.<br><br><u><b>On Right Click:</b></u><b>Return a target's soul prematurely, blinding, slowing and teleporting them to you.</li>
+      </ul>
+    </td>
+  </tr>
+</table>
+
+## Serpentine Valour
+<table>
+  <tr>
+    <td><img src="https://github.com/jay-jay0101/Simply-More/blob/main/wiki-media/serpentine_valour.gif?raw=true" width="400px"></td>
+    <td width="400px">
+      <ul>
+        <li><b>Weapon Type:</b> Great Spear</li>
+        <li><b>Attack Damage:</b> 11</li>
+        <li><b>Attack Speed:</b> 0.7</li>
+        <br>
+        <li><u><b>Unique Effect:</b> Fatal Strike</u><br>This weapon deals 4 additional damage if the target has poison or venom.<br><br><u><b>On Right Click:</b></u><b>Summon 4 poison bolts above you which will chase down enemies. Poison bolts will wait 2 seconds before firing if an enemy is within 5 blocks of you when spawning.</li>
+      </ul>
+    </td>
+  </tr>
+</table>
+
+## Serpentine Valour
+<table>
+  <tr>
+    <td><img src="https://github.com/jay-jay0101/Simply-More/blob/main/wiki-media/lustrous_moxie.gif?raw=true" width="400px"></td>
+    <td width="400px">
+      <ul>
+        <li><b>Weapon Type:</b> Great Spear</li>
+        <li><b>Attack Damage:</b> 11</li>
+        <li><b>Attack Speed:</b> 1</li>
+        <br>
+        <li><u><b>Unique Effect:</b> Radiant Mark</u><br>Chance on hit to apply Radiant Mark. You deal true damage equal to the level of Radiant Mark on the target on each hit. Radiant Mark is stackable, but has a lower duration the more it is applied.<br><br><u><b>Hold Right Click:</b></u><b>After a short windup, teleport to the closest foe inflicted with Radiant Mark. Cause an eruption of light that damages and pushes enemies away. You are stunned after teleporting.</li>
+      </ul>
+    </td>
+  </tr>
+</table>
+
 ---
 Multiple [weapon types](https://github.com/jay-jay0101/simplymore/wiki/Weapon-Types) are based on Unique Weapons from Simply Swords. Due to that, the following Unique Weapons from Simply Swords are effectively reclassified:
 
